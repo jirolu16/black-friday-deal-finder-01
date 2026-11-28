@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DealCheck — Black Friday 2026 Deal Finder</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>DealCheck</h1><p class="tag">45 real Black Friday &amp; Cyber Monday deals, found and checked on Sat 28 Nov 2026</p>
+<div class="stats" id="stats"></div></header>
+<div class="controls">
+  <input id="q" type="search" placeholder="Search deals, stores, categories">
+  <div id="chips" class="chips"></div>
+  <label>Store <select id="store"></select></label>
+  <label>Discount <select id="min"><option value="0">All</option><option value="25">25%+</option><option value="40">40%+</option><option value="50">50%+</option></select></label>
+  <label>Sort <select id="sort"><option value="score">Best deal score</option><option value="pct">Biggest % off</option><option value="saving">Biggest $ saving</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></label>
+</div>
+<p id="count" class="count" aria-live="polite"></p>
+<main id="grid"></main>
+<footer><h2>How these deals were checked</h2>
+<p>Every price below was read from a named Black Friday roundup, ad preview, or store deals page on Sat 28 Nov 2026, then compared with the usual price listed alongside it. Where the same product appeared at more than one tracked store, the cards cross-link each other so the cheapest listing is easy to spot. The deal score combines the percentage off with the dollar saving, and the verdict label turns that score into plain language.</p>
+<p>Sources: Walmart Black Friday Top 100 page, DealNews Walmart, Target and Best Buy roundups, Benzinga Black Friday wire, 9to5Toys Walmart and Best Buy roundups, Best Buy Black Friday ad preview, Target deals roundup (Drivepedia), GeekyGoo Amazon roundup, Dan's Deals Amazon device sale, Passionate Penny Pincher Amazon deals, and the Sam's Club Black Friday guide.</p>
+<p>Prices can change or sell out at any time. Always confirm the price on the store page before you buy.</p></footer>
+<script type="module" src="main.js"></script>
+</body></html>
